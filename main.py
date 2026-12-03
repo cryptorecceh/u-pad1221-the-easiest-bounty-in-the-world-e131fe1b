@@ -10,7 +10,7 @@ no randomness.
 import os
 import sys
 
-WORD = "ineffable"
+WORD = "numinous"
 
 
 def check_word(word):
